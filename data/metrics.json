@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-01",
+ "updated": "2026-12-01",
  "source_note": "Google Scholar (atualizado manualmente) / ORCID (automático)",
  "google_scholar": {
   "citations": 5053,
@@ -9,7 +9,7 @@
   "profile": "https://scholar.google.com/citations?user=VEjEF-oAAAAJ"
  },
  "orcid": {
-  "works": 157,
+  "works": 159,
   "id": "0000-0003-1174-178X"
  }
 }
